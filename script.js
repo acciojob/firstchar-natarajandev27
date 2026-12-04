@@ -4,6 +4,7 @@ function firstChar(text) {
 	for(let i=0; i<=text.length-1; i++) {
 		if(text[i] !== " ") {
 			char = text[i];
+			break;
 		} 
 	}
 
